@@ -1,4 +1,6 @@
-Full stack developer in the UK (Laravel, Livewire, Tailwind, Vue). Musician of 20+ years.
+Full stack developer in the UK. Musician of 20+ years.
+
+<!-- (Laravel, Livewire, Tailwind, Vue). -->
 
 <!--
 **JustMetalCake/JustMetalCake** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
